@@ -1,0 +1,24 @@
+{
+  "name": "accounting-terms-glossary",
+  "version": "1.0.0",
+  "description": "Accounting & Economic Terms Glossary | دليل المصطلحات المحاسبية والاقتصادية — Bilingual (Arabic & English) explanations of accounting, finance and economic terms, using the Arabic terminology of the IFRS Arabic translation, with alternative wording and practical examples from businesses in Saudi Arabia and the Gulf.",
+  "author": {
+    "name": "Rama Al Bringi – SCPA",
+    "url": "https://www.linkedin.com/in/rama-albringi",
+    "email": "ramaalbrin@gmail.com"
+  },
+  "homepage": "https://www.linkedin.com/in/rama-albringi",
+  "keywords": [
+    "accounting-terms",
+    "glossary",
+    "ifrs",
+    "arabic-accounting",
+    "economics",
+    "financial-terms",
+    "مصطلحات-محاسبية",
+    "مصطلحات-اقتصادية",
+    "قاموس-محاسبي",
+    "معايير-المحاسبة-الدولية",
+    "ترجمة-مالية"
+  ]
+}

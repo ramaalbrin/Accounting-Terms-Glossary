@@ -1,0 +1,14 @@
+{
+  "name": "rama-albringi-plugins",
+  "owner": {
+    "name": "Rama Al Bringi – SCPA",
+    "email": "ramaalbrin@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "accounting-terms-glossary",
+      "source": "./",
+      "description": "Accounting & Economic Terms Glossary | دليل المصطلحات المحاسبية والاقتصادية — bilingual Arabic & English explanations of accounting, finance and economic terms."
+    }
+  ]
+}
