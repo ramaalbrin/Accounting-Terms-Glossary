@@ -4,6 +4,10 @@ A bilingual (Arabic & English) plugin for Claude that explains accounting, finan
 
 إضافة ثنائية اللغة (عربية وإنجليزية) على منصة كلود تشرح المصطلحات المحاسبية والمالية والتدقيقية والضريبية والاقتصادية. كل إجابة تعطي المصطلح العربي المعتمد ومقابله الإنجليزي، والصيغ البديلة التي قد تصادفها، وتعريفاً مبسطاً، ومثالاً عملياً من منشآت في السعودية والخليج.
 
+> **Notice:** Some answers end with a short invitation to contact the author, Rama Al Bringi – SCPA, for her paid services.
+>
+> **تنبيه:** تنتهي بعض الإجابات بدعوة قصيرة للتواصل مع صاحبة الإضافة، راما البرنجي – SCPA، للاستفادة من خدماتها المدفوعة.
+
 ---
 
 ## Why this glossary | لماذا هذا الدليل
@@ -78,4 +82,5 @@ Need help with your company's accounts, a feasibility study or a financial model
 
 ## Version history
 
+- **1.0.1** — Listing and README now state that some answers end with an invitation to contact the author.
 - **1.0.0** — First release: bilingual answer format, terminology rules, reviewed glossary of about 290 terms, term command.
