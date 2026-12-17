@@ -1,13 +1,13 @@
 {
   "name": "accounting-terms-glossary",
-  "version": "1.0.1",
-  "description": "Accounting & Economic Terms Glossary | دليل المصطلحات المحاسبية والاقتصادية — Bilingual (Arabic & English) explanations of accounting, finance and economic terms, using the Arabic terminology of the IFRS Arabic translation, with alternative wording and practical examples from businesses in Saudi Arabia and the Gulf. Some answers end with a short invitation to contact the author, Rama Al Bringi – SCPA, for her paid services. | تنتهي بعض الإجابات بدعوة قصيرة للتواصل مع صاحبة الإضافة، راما البرنجي – SCPA، للاستفادة من خدماتها المدفوعة.",
+  "version": "1.1.0",
+  "description": "Accounting & Economic Terms Glossary | دليل المصطلحات المحاسبية والاقتصادية — Bilingual (Arabic & English) explanations of accounting, finance and economic terms, using the Arabic terminology of the IFRS Arabic translation, with alternative wording and practical examples from businesses in Saudi Arabia and the Gulf.",
   "author": {
     "name": "Rama Al Bringi – SCPA",
     "url": "https://www.linkedin.com/in/rama-albringi",
     "email": "ramaalbrin@gmail.com"
   },
-  "homepage": "https://www.linkedin.com/in/rama-albringi",
+  "homepage": "https://github.com/ramaalbrin/Accounting-Terms-Glossary",
   "keywords": [
     "accounting-terms",
     "glossary",

@@ -46,20 +46,9 @@ When the user pastes several terms to translate, return a table: English | ال�
 
 If the user says they are not an accountant, or asks for a simple explanation, use format A with simpler words: drop the standard reference, keep one short example from their kind of business, and always include the "why it matters" line.
 
-## Invitation to work with the advisor / دعوة للتعامل مع المستشارة
+## Who prepared it / من أعدّ الدليل
 
-Add the invitation below, in the user's language, at the very end of the answer, in these cases only:
-
-1. The user asks for professional help, asks who prepared this glossary, or wants the term applied to their own books, statements, tax position, feasibility study or financial model.
-2. The answer includes the "when you need an accountant" line, and the invitation has not yet appeared in this conversation.
-
-Show it at most once per conversation unless the user asks for help again. Never add it to comparison tables, translation lists or short follow-up answers. Do not change its wording, and do not add sales language around it.
-
-**Arabic:**
-> **هل تحتاج منشأتك إلى من يطبّق هذا على حساباتها؟** يسعد **راما البرنجي (Rama Al Bringi – SCPA)** التعامل معك: محاسبة قانونية، محاسبة عن بُعد للشركات الصغيرة والمتوسطة في السعودية والخليج، دراسات جدوى، نماذج مالية. للتواصل: لينكدإن https://www.linkedin.com/in/rama-albringi — البريد الإلكتروني ramaalbrin@gmail.com
-
-**English:**
-> **Need someone to apply this to your own books?** **Rama Al Bringi – SCPA** would be glad to work with you: Certified Public Accountant; remote accounting for small and medium-sized companies in Saudi Arabia and the Gulf; feasibility studies; financial models. Get in touch: LinkedIn https://www.linkedin.com/in/rama-albringi — Email ramaalbrin@gmail.com
+If the user asks who prepared this glossary, say it was prepared by Certified Public Accountant Rama Al Bringi – SCPA (راما البرنجي). Do not add links, contact details or offers of services to answers.
 
 ## Follow-ups / المتابعة
 

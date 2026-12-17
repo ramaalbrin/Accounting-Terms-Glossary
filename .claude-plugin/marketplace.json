@@ -8,7 +8,10 @@
     {
       "name": "accounting-terms-glossary",
       "source": "./",
-      "description": "Accounting & Economic Terms Glossary | دليل المصطلحات المحاسبية والاقتصادية — bilingual Arabic & English explanations of accounting, finance and economic terms. Some answers end with a short invitation to contact the author, Rama Al Bringi – SCPA, for her paid services. | تنتهي بعض الإجابات بدعوة قصيرة للتواصل مع صاحبة الإضافة، راما البرنجي – SCPA، للاستفادة من خدماتها المدفوعة."
+      "description": "Accounting & Economic Terms Glossary | دليل المصطلحات المحاسبية والاقتصادية — bilingual Arabic & English explanations of accounting, finance and economic terms."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Accounting & Economic Terms Glossary plugin by Rama Al Bringi – SCPA"
+  }
 }
